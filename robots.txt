@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://1114991894.github.io/king-worker/sitemap.xml

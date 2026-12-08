@@ -1,61 +1,49 @@
-# Consultant Club — 官方网站
+# 京生数智工作台 · 营销页
 
-AI 与咨询融合落地的咨询公司平台官网，侧重 **AI 咨询** 与 **咨询项目** 展示。
+面向搜索引擎与生成式引擎（GEO）优化的单页营销站，主张「让表格加班，你准时下班」。
 
-🔗 **在线访问**：https://1114991894.github.io/Consultant-Club/
+🔗 在线访问：https://1114991894.github.io/king-worker/  
+🔗 产品与注册入口：https://worker.baijingzixun.top  
+📞 联系：15158195310
 
----
+## 页面内容
+- 首屏：产品主张、核心数据、工作台自动运行界面
+- 痛点：替表格打工的三个典型场景
+- 核心能力：只录一次、自动催办、团队可视、当天上手
+- 岗位入口：财务 / 采购 / 人事 / 生产 / 销售 / 电商运营
+- 前后对比：对账、比价、日报的 Before / After
+- 信任背书：产品保障与典型用户反馈
+- 价格：个人版 ¥99、团队基础版 ¥299、团队高级版 ¥999、企业版定制
+- FAQ：7 个结构化问答，同步输出 FAQPage 结构化数据
+- 转化：联系二维码、电话、底部悬浮条与快速开通表单
 
-## 项目结构
+## SEO / GEO 配置
+- `index.html` 内嵌 JSON-LD：Organization / WebSite / WebPage / SoftwareApplication / FAQPage
+- canonical、robots、Open Graph、Twitter Card 元信息
+- `sitemap.xml`、`robots.txt`、`llms.txt`（面向大模型的站点摘要）
+- 所有注册 / 体验 / 咨询按钮与表单提交统一跳转官方站点
 
+## 文件结构
 ```
-.
-├── index.html                          # 官网主文件（单文件站，HTML+CSS+JS 全内置）
-├── profile-print.html                  # 公司简介 PDF 的印刷版源文件（A4 版式）
-├── Consultant Club 公司简介.pdf         # 11 页 A4 公司简介（可直接发客户）
-├── assets/                             # 团队成员头像
-│   ├── team-yang.jpg                   # 杨景宇 · 战略顾问
-│   ├── team-liu.jpg                    # 刘诠案 · AI技术咨询顾问
-│   ├── team-doris.jpg                  # Doris · 业绩增长教练
-│   └── team-li.jpg                     # 李文科 · 组织发展顾问
-└── .nojekyll                           # 关闭 Jekyll 处理，保证资源原样发布
-```
-
-## 官网板块
-
-| 板块 | 内容 |
-| --- | --- |
-| Hero | 品牌主张「让每一家中小企业，进入高速成长状态」+ 关键数据 |
-| 关于我们 | 使命与信念 + 三位一体路径（战略咨询 × 智能体定制 × 对赌落地陪跑） |
-| 项目咨询师 | 4 位顾问及专业背书 |
-| 咨询师价值 | 平台为咨询师提供的六项价值 + 申请入口 |
-| 服务体系 | 组织诊断与增长分析 / 战略重构设计 / 运营效率优化 / 专项问题解决方案 |
-| AI 咨询 | AI 策略模拟 · 业务智能体定制 · 人才训练系统 · AI 应用落地陪跑 |
-| 咨询项目 | 17 个代表案例，支持按战略规划 / 绩效体系 / 组织变革 / 人才发展 / 业绩增长 / 专项培训 筛选 |
-| 管理诊断 | 三类最需要诊断的企业 + 诊断的三大价值 |
-| 商务合作 | 合作方式、零风险承诺与联系方式 |
-
-## 特性
-
-- 纯静态单文件站，无构建步骤、无外部依赖（仅字体走 CDN）
-- 响应式布局，适配移动端
-- 滚动侦测导航、入场动效、案例筛选、数字滚动
-- 支持 `prefers-reduced-motion` 无障碍降级
-
-## 重新生成 PDF
-
-修改 `profile-print.html` 后，用 Edge/Chrome 无头模式打印为 A4 PDF：
-
-```bash
-msedge --headless=new --disable-gpu --no-pdf-header-footer \
-  --print-to-pdf="Consultant Club 公司简介.pdf" \
-  --virtual-time-budget=15000 profile-print.html
+index.html          # 单页营销站（含结构化数据）
+assets/css/style.css
+assets/js/main.js
+assets/favicon.svg
+sitemap.xml
+robots.txt
+llms.txt
+README.md
+.nojekyll
 ```
 
 ## 本地预览
+直接用浏览器打开 `index.html`，或在目录内启动静态服务：
 
-直接用浏览器打开 `index.html` 即可。
+```bash
+python -m http.server 8080
+```
 
----
+## 发布
+文件位于仓库 `main` 分支根目录，由 GitHub Pages 自动发布。已存在 `.nojekyll` 以确保静态资源原样提供。
 
-© 2026 Consultant Club · 深入一线 · 管理进化 · 陪伴成长 · 驱动增长
+© 2026 京生数智工作台 · 百鲸咨询
